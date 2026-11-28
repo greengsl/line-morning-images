@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "layout": "portrait",
+  "source": "pexels",
+  "photographer": "nurmuallim Rahman",
+  "source_url": "https://www.pexels.com/photo/scenic-mountain-path-with-wildflowers-in-bloom-29979255/",
+  "pexels_photo_id": "29979255",
+  "blessing": "願陽光與好事，都在今天與你相遇",
+  "photo_theme": "sun rays mountain meadow wildflowers nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 13.0,
+    "maximum": 25.0,
+    "rain": 0.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  },
+  "taoyuan": {
+    "minimum": 15.0,
+    "maximum": 22.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "早晚添衣"
+  }
+}
