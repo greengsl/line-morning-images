@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "layout": "landscape",
+  "source": "pexels",
+  "photographer": "Sonny Vermeer",
+  "source_url": "https://www.pexels.com/photo/purple-heather-in-august-on-the-hoorneboegse-heide-hilversum-the-netherlands-18596379/",
+  "pexels_photo_id": "18596379",
+  "blessing": "願今天有好天氣，也有好心情",
+  "photo_theme": "golden sunrise wildflower meadow nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 14.0,
+    "maximum": 26.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "早晚添衣"
+  },
+  "taoyuan": {
+    "minimum": 11.0,
+    "maximum": 25.0,
+    "rain": 0.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  }
+}
