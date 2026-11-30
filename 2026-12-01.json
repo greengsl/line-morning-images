@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "layout": "square",
+  "source": "pexels",
+  "photographer": "Plato Terentev",
+  "source_url": "https://www.pexels.com/photo/sunlight-filtering-through-misty-forest-trees-39922669/",
+  "pexels_photo_id": "39922669",
+  "blessing": "帶著微笑出發，迎接美好的一天",
+  "photo_theme": "butterfly wildflowers sunrise nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 12.0,
+    "maximum": 26.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "早晚添衣"
+  },
+  "taoyuan": {
+    "minimum": 14.0,
+    "maximum": 26.0,
+    "rain": 0.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  }
+}
