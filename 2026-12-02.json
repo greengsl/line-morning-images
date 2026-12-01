@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "layout": "portrait",
+  "source": "pexels",
+  "photographer": "Brian Phetmeuangmay",
+  "source_url": "https://www.pexels.com/photo/scenic-lake-view-at-sunrise-through-pine-trees-36244124/",
+  "pexels_photo_id": "36244124",
+  "blessing": "新的一天，願一切平安順心",
+  "photo_theme": "peaceful deer forest lake sunrise nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 15.0,
+    "maximum": 28.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "早晚添衣"
+  },
+  "taoyuan": {
+    "minimum": 16.0,
+    "maximum": 28.0,
+    "rain": 0.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  }
+}
