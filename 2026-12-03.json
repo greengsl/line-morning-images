@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "layout": "landscape",
+  "source": "pexels",
+  "photographer": "Daniel  Wells",
+  "source_url": "https://www.pexels.com/photo/scenic-spring-path-through-english-countryside-37555066/",
+  "pexels_photo_id": "37555066",
+  "blessing": "願今天的每一步都從容自在",
+  "photo_theme": "serene forest trail wildflowers morning nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 14.0,
+    "maximum": 30.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "注意防曬補水"
+  },
+  "taoyuan": {
+    "minimum": 17.0,
+    "maximum": 27.0,
+    "rain": 0.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  }
+}
