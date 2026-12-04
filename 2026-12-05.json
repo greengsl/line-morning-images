@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "layout": "portrait",
+  "source": "pexels",
+  "photographer": "luizph",
+  "source_url": "https://www.pexels.com/photo/photo-of-a-field-with-grass-and-flowers-7708852/",
+  "pexels_photo_id": "7708852",
+  "blessing": "願今天有好天氣，也有好心情",
+  "photo_theme": "golden sunrise wildflower meadow nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 16.0,
+    "maximum": 29.0,
+    "rain": 0.0,
+    "condition": "多雲",
+    "advice": "早晚添衣"
+  },
+  "taoyuan": {
+    "minimum": 18.0,
+    "maximum": 29.0,
+    "rain": 2.0,
+    "condition": "有霧",
+    "advice": "早晚添衣"
+  }
+}
