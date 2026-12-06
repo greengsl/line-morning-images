@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "layout": "square",
+  "source": "pexels",
+  "photographer": "Denzel V",
+  "source_url": "https://www.pexels.com/photo/silhouette-of-plants-during-sunset-13180594/",
+  "pexels_photo_id": "13180594",
+  "blessing": "新的一天，願一切平安順心",
+  "photo_theme": "peaceful deer forest lake sunrise nature",
+  "weather_source": "Open-Meteo",
+  "nantou": {
+    "minimum": 19.0,
+    "maximum": 30.0,
+    "rain": 27.0,
+    "condition": "多雲",
+    "advice": "注意防曬補水"
+  },
+  "taoyuan": {
+    "minimum": 22.0,
+    "maximum": 32.0,
+    "rain": 4.0,
+    "condition": "多雲",
+    "advice": "注意防曬補水"
+  }
+}
